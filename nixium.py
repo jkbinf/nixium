@@ -2,7 +2,7 @@ import sys
 import subprocess
 import re
 
-FILE_PATH = "/etc/nixos/nixium-packages.nix"
+FILE_PATH = "/etc/nixos/nixium.nix" # This specifies the file path (I have updated this to be nixium.nix so that it looks better). You will have to make "nixium.nix" in the same directory as your configuration.nix (as specified in the readme.md), and then include it into your main configuration file.
 
 
 def read_file():
